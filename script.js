@@ -33,6 +33,6 @@ document.querySelectorAll(".reveal").forEach((element) => {
 });
 
 document.querySelectorAll("[data-apk-size]").forEach((element) => {
-  element.textContent = "165 MiB (173 MB)";
+  element.textContent = "119.2 MiB (125 MB)";
 });
 document.querySelector("#year").textContent = new Date().getFullYear();
